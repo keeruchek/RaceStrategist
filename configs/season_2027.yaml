@@ -1,0 +1,11 @@
+season: 2027
+status: "TEMPLATE - verify against official publications"
+sources:
+  fia_regulations: "https://www.fia.com/regulation/category/110"
+  pirelli: "https://press.pirelli.com/"
+  formula1_calendar: "https://www.formula1.com/"
+race_calendar: []
+compound_definitions: []
+event_compound_nominations: {}
+sporting_constraints: {}
+pit_lane_metadata: {}
