@@ -69,27 +69,6 @@ npm test               # Node engine tests (no dependencies)
 cd backend && python -m unittest discover -s tests -v
 ```
 
-## Deploy to GitHub Pages
-
-1. Create a new GitHub repository (e.g. `f1-race-strategist`).
-2. Upload this project's files to the repository root — or push with git:
-   ```bash
-   git init
-   git add .
-   git commit -m "APEX digital race strategist"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/f1-race-strategist.git
-   git push -u origin main
-   ```
-3. In the repository, go to **Settings → Pages → Build and deployment** and
-   choose **GitHub Actions**.
-4. The included [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)
-   publishes the static site on every push to `main`. Your strategist will be
-   live at `https://YOUR_USERNAME.github.io/f1-race-strategist/`.
-
-Because the site is plain static files at the repository root, **Settings →
-Pages → Deploy from a branch → `main` / (root)** also works without Actions.
-
 ## Python backend (optional API)
 
 The same simulation approach is implemented in Python behind FastAPI, for
