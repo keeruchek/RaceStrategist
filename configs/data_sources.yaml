@@ -1,0 +1,14 @@
+fastf1:
+  docs: https://docs.fastf1.dev/
+openf1:
+  docs: https://openf1.org/
+  base_url: https://api.openf1.org/v1
+open_meteo:
+  docs: https://open-meteo.com/en/docs
+jolpica:
+  docs: https://github.com/jolpica/jolpica-f1
+  base_url: https://api.jolpi.ca/ergast/f1
+pirelli:
+  url: https://press.pirelli.com/
+fia:
+  url: https://www.fia.com/regulation/category/110
